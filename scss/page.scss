@@ -439,6 +439,13 @@ body {
 
 .swiper-container {
   width: 100%;
+  overflow: hidden;
+}
+
+// Stretch the hero slide to the container's height (this used to come from Swiper's stylesheet)
+.swiper-wrapper,
+.hero-slide {
+  height: 100%;
 }
 
 .swiper-button-prev {
