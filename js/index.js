@@ -6,24 +6,7 @@ const mobileNavLinks = mobileMenu.querySelectorAll("a");
 
 let burgerOpen = false;
 
-const mySwiper = new Swiper('.swiper-container', {
-    direction: 'horizontal',
-    loop: true,
-    pagination: {
-        el: '.swiper-pagination',
-    },
-    navigation: {
-        nextEl: '.swiper-button-next',
-        prevEl: '.swiper-button-prev',
-    },
-    simulateTouch: true,
-    effect: 'fade',
-    fadeEffect: {
-        crossFade: true
-    },
-});
-
-const adjustSwiperHeight = (e) => {
+const adjustHeroHeight = (e) => {
     if (window.innerHeight < 1000) {
         swiperContainer.style.height = `${window.innerHeight - navWrapper.clientHeight}px`
     } else {
@@ -51,6 +34,6 @@ mobileNavLinks.forEach(e => {
     })
 });
 
-window.addEventListener('resize', adjustSwiperHeight);
+window.addEventListener('resize', adjustHeroHeight);
 
-adjustSwiperHeight();
+adjustHeroHeight();
