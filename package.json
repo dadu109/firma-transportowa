@@ -1,7 +1,8 @@
 {
   "devDependencies": {
-    "parcel": "^1.12.4",
-    "sass": "^1.26.3"
+    "@parcel/transformer-sass": "^2.16.4",
+    "parcel": "^2.16.4",
+    "sass": "^1.109.0"
   },
   "dependencies": {
     "animate.css": "^3.7.2",
@@ -10,5 +11,8 @@
   "scripts": {
     "dev": "parcel index.html",
     "build": "parcel build index.html"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.10"
   }
 }
